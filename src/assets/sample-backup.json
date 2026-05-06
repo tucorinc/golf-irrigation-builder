@@ -1,0 +1,45 @@
+{
+  "result": {
+    "id": "template",
+    "dateTime": "2026-01-01 00:00:00",
+    "we::stationGroup": {
+      "fields": [
+        { "id": 1, "name": "id", "type": "u16", "arrayLen": 0 },
+        { "id": 2, "name": "name", "type": "byteStr", "arrayLen": 0 }
+      ],
+      "records": []
+    },
+    "we::pipe": {
+      "fields": [
+        { "id": 1, "name": "id", "type": "u16", "arrayLen": 0 },
+        { "id": 2, "name": "name", "type": "byteStr", "arrayLen": 0 }
+      ],
+      "records": []
+    },
+    "io": {
+      "fields": [
+        { "id": 1, "name": "id", "type": "u16", "arrayLen": 0 },
+        { "id": 2, "name": "name", "type": "byteStr", "arrayLen": 0 }
+      ],
+      "records": []
+    },
+    "lu": {
+      "fields": [
+        { "id": 1, "name": "id", "type": "u16", "arrayLen": 0 },
+        { "id": 2, "name": "name", "type": "byteStr", "arrayLen": 0 }
+      ],
+      "records": []
+    },
+    "we::station": {
+      "fields": [
+        { "id": 1, "name": "id", "type": "u16", "arrayLen": 0 },
+        { "id": 2, "name": "name", "type": "byteStr", "arrayLen": 0 },
+        { "id": 3, "name": "groupId", "type": "u16", "arrayLen": 1 },
+        { "id": 4, "name": "hole", "type": "u8", "arrayLen": 0 },
+        { "id": 5, "name": "area", "type": "byteStr", "arrayLen": 0 },
+        { "id": 6, "name": "zone", "type": "u8", "arrayLen": 0 }
+      ],
+      "records": []
+    }
+  }
+}
